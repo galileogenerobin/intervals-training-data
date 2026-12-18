@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:00:02.299064",
+  "generated_at": "2026-12-18T00:25:32.993790",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -169,6 +169,64 @@
           "zone": 2,
           "training_load": 0.4326716,
           "decoupling": 15.46178
+        }
+      ]
+    },
+    {
+      "activity_id": "i224237157",
+      "date": "2026-12-18",
+      "type": "Run",
+      "name": "20 min E run",
+      "interval_summary": [
+        "2x 7m36s 7:36",
+        "1x 6m13s 7:37"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "456s@144w83rpm",
+          "duration_secs": 464,
+          "avg_power": 137,
+          "max_power": 163,
+          "avg_hr": 139,
+          "max_hr": 155,
+          "avg_cadence": 84.010895,
+          "zone": 1,
+          "training_load": 4.8171654,
+          "decoupling": 1.2296418
+        },
+        {
+          "type": "WORK",
+          "label": "456s@144w83rpm",
+          "duration_secs": 448,
+          "avg_power": 151,
+          "max_power": 176,
+          "avg_hr": 153,
+          "max_hr": 157,
+          "avg_cadence": 82.82143,
+          "zone": 2,
+          "training_load": 5.679337,
+          "decoupling": 3.935153
+        },
+        {
+          "type": "WORK",
+          "label": "373s@148w84rpm",
+          "duration_secs": 373,
+          "avg_power": 148,
+          "max_power": 168,
+          "avg_hr": 157,
+          "max_hr": 161,
+          "avg_cadence": 83.74531,
+          "zone": 2,
+          "training_load": 4.6049385,
+          "decoupling": -4.742796
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 159,
+          "max_hr": 159,
+          "zone": 2
         }
       ]
     }
