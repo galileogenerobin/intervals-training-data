@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:33:57.314158",
+  "generated_at": "2026-12-29T10:03:04.515162",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -316,6 +316,27 @@
           "zone": 3,
           "training_load": 0.12583101,
           "decoupling": -1.594741
+        }
+      ]
+    },
+    {
+      "activity_id": "i229282686",
+      "date": "2026-12-29",
+      "type": "Run",
+      "name": "Afternoon Run",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 4421,
+          "avg_power": 49,
+          "max_power": 357,
+          "avg_hr": 159,
+          "max_hr": 188,
+          "avg_cadence": 60.991318,
+          "zone": 2,
+          "training_load": 4.340464,
+          "decoupling": 3.4709866
         }
       ]
     }
