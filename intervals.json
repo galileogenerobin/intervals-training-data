@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:09:21.795054",
+  "generated_at": "2026-12-31T06:28:53.494306",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -260,6 +260,27 @@
           "zone": 2,
           "training_load": 4.340464,
           "decoupling": 3.4709866
+        }
+      ]
+    },
+    {
+      "activity_id": "i230198203",
+      "date": "2026-12-31",
+      "type": "Run",
+      "name": "Morning Run",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 90,
+          "avg_power": 47,
+          "max_power": 219,
+          "avg_hr": 124,
+          "max_hr": 148,
+          "avg_cadence": 49.719513,
+          "zone": 1,
+          "training_load": 0.04747764,
+          "decoupling": 78.773766
         }
       ]
     }
